@@ -1,16 +1,21 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**telunandini2007-maker/telunandini2007-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# T. NANDINI
+### B.Tech CSE | Developer in Progress
 
-Here are some ideas to get you started:
+### Turning ideas into working projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+### 👩‍💻 About Me
+
+```python
+name: "T. Nandini"
+education: "B.Tech - Computer Science and Engineering"
+year: "Second Year"
+interests:
+    - "Software Development"
+    - "Frontend Development"
+    - "Java & Python"
